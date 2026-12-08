@@ -43,6 +43,23 @@ python3 main.py
 - **Look:** warm amber against cool blue rain, 8% film grain, vignette,
   the `LanternWarm` LUT on every clip, lock verified frame vs frame.
 
+## Scene-by-scene prompts
+
+Each scene reuses the LOCK and the template; only the action and the
+sound cue change:
+
+| Scene | Action | Sound cue |
+| --- | --- | --- |
+| 1 | Milo trots down the rainy street, tail high | soft steps, bell jingle |
+| 2 | He stops, ears forward, rain on whiskers | rain swells, steps stop |
+| 3 | He finds the unlit paper lantern | rain only, one piano note |
+| 4 | He nudges it; it glows amber | lantern hum swells in |
+| 5 | Close-up: Milo's face in lantern light, rain bokeh | hum + piano motif, rain soft |
+
+The seed (`19960429`), the grade LUT (`LanternWarm`), and the rain loop
+at -18dB never change between scenes; a frame that breaks the lock is
+re-rendered with the same seed before the edit moves on.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
